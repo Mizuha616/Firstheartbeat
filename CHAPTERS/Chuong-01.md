@@ -315,6 +315,8 @@ Cô chống cằm, suy nghĩ.
 
 Ánh mắt vô tình lướt qua tấm poster quảng cáo âm nhạc có dòng chữ **A → Z** trên tường.
 
+— Tôi là Aizu. Chữ A…
+
 — A to Z! Từ giờ anh là Z nhé.
 
 — Z?
